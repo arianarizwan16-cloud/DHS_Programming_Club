@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Raspberry Pi | Dulaney Programming Club</title>
+    <meta name="description" content="What the Raspberry Pi Pico is and why it is worth learning.">
+    <link rel="stylesheet" href="stylesheet.css">
+    <script src="index.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+      <a class="logo" href="index.html"><img src="team-logo.png" alt="Dulaney Programming Club home" width="412" height="480"></a>
+      <nav aria-label="Main">
+        <a class="brand" href="index.html">Dulaney Programming Club</a>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="announcements.html">Announcements</a></li>
+          <li><a href="tracks.html">Tracks</a></li>
+          <li><a href="cybersecurity.html">Cybersecurity</a></li>
+          <li><a href="raspberry-pi.html" aria-current="page">Raspberry Pi</a></li>
+          <li><a href="game-jam.html">Game Jam</a></li>
+          <li><a href="join.html">Join</a></li>
+        </ul>
+      </nav>
+      <a class="logo" href="https://dulaneyhs.bcps.org/"><img src="logo.png" alt="Dulaney High School" width="341" height="480"></a>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro page-title">
+        <div class="wrap">
+          <h1>Raspberry Pi</h1>
+          <p class="lead">Write code that controls real things.</p>
+        </div>
+      </section>
+
+      <section class="wrap">
+        <h2>What is it?</h2>
+        <p class="lead">Raspberry Pi makes small, low-cost boards for learning and building. Our club uses the Raspberry Pi Pico H.</p>
+        <p>The Pico is a microcontroller: a tiny chip that runs one program, over and over. You write the code on your computer and send it to the Pico over USB. Its pins connect to lights, buttons, sensors and motors, so your code can make them work.</p>
+        <p>The H means the metal pins are already attached, so there's no soldering to get started.</p>
+      </section>
+
+      <section class="band">
+        <div class="wrap">
+          <h2>Make it blink</h2>
+          <p>Blinking a light is the classic first project. Change the wait time and watch what the light does.</p>
+          <div class="blink">
+<pre><code>from machine import Pin
+from time import sleep
+
+led = Pin("LED", Pin.OUT)
+
+while True:
+    led.toggle()
+    sleep(<span id="wait-code">0.5</span>)</code></pre>
+            <div>
+              <div class="led" id="led" role="img" aria-label="Simulated light"></div>
+              <label for="wait">Wait <output id="wait-amount" for="wait">0.5</output> seconds</label>
+              <input id="wait" type="range" min="0.2" max="2" step="0.1" value="0.5">
+              <button type="button" class="button" id="run">Run</button>
+            </div>
+          </div>
+          <p>This is real code for the Pico. It uses the small light built into the board, so you don't need any other parts.</p>
+        </div>
+      </section>
+
+      <section class="wrap">
+        <h2>Why learn it?</h2>
+        <ul class="topics">
+          <li><strong>See code work</strong> A light turns on or a motor spins because of something you wrote.</li>
+          <li><strong>Use your Python</strong> The Pico runs MicroPython, a small version of Python.</li>
+          <li><strong>Learn electronics</strong> Find out how circuits, sensors and code fit together.</li>
+          <li><strong>Know the tech</strong> Microcontrollers run everyday things like microwaves, toys and thermostats.</li>
+        </ul>
+      </section>
+
+      <section class="band">
+        <div class="wrap">
+          <h2>What you could build</h2>
+          <ul class="links">
+            <li>A traffic light</li>
+            <li>A reaction-time game</li>
+            <li>A temperature alarm</li>
+            <li>A small robot</li>
+          </ul>
+          <p>Want to try it? Come to a Thursday meeting. <a href="join.html">How to join</a></p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p class="wrap">Programming Club at <a href="https://dulaneyhs.bcps.org/">Dulaney High School</a></p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tracks | Dulaney Programming Club</title>
+    <meta name="description" content="Python, Java and C++, game building, cybersecurity and Raspberry Pi.">
+    <link rel="stylesheet" href="stylesheet.css">
+    <script src="index.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+      <a class="logo" href="index.html"><img src="team-logo.png" alt="Dulaney Programming Club home" width="412" height="480"></a>
+      <nav aria-label="Main">
+        <a class="brand" href="index.html">Dulaney Programming Club</a>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="announcements.html">Announcements</a></li>
+          <li><a href="tracks.html" aria-current="page">Tracks</a></li>
+          <li><a href="cybersecurity.html">Cybersecurity</a></li>
+          <li><a href="raspberry-pi.html">Raspberry Pi</a></li>
+          <li><a href="game-jam.html">Game Jam</a></li>
+          <li><a href="join.html">Join</a></li>
+        </ul>
+      </nav>
+      <a class="logo" href="https://dulaneyhs.bcps.org/"><img src="logo.png" alt="Dulaney High School" width="341" height="480"></a>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro page-title">
+        <div class="wrap">
+          <h1>Pick your track</h1>
+          <p class="lead">Choose what interests you.</p>
+        </div>
+      </section>
+
+      <!-- Each button shows the panel with the matching id -->
+      <section class="wrap">
+        <div class="tracks">
+          <div class="track-buttons" hidden>
+            <button type="button" aria-controls="python">Python</button>
+            <button type="button" aria-controls="java">Java / C++</button>
+            <button type="button" aria-controls="games">Game building</button>
+            <button type="button" aria-controls="cyber">Cybersecurity</button>
+            <button type="button" aria-controls="pi">Raspberry Pi</button>
+          </div>
+
+          <div class="track-panels">
+            <article id="python" class="panel">
+              <h3>Python</h3>
+              <p>Start coding from scratch. No experience needed.</p>
+<pre><code>name = input("What's your name? ")
+print(f"Welcome to the club, {name}!")</code></pre>
+            </article>
+
+            <article id="java" class="panel">
+              <h3>Java / C++</h3>
+              <p>Go deeper into how programs are built.</p>
+<pre><code>for (int i = 3; i &gt; 0; i--) {
+    System.out.println(i + "...");
+}
+System.out.println("Hello, Dulaney!");</code></pre>
+            </article>
+
+            <article id="games" class="panel">
+              <h3>Game building</h3>
+              <p>Design and code your own playable games.</p>
+<pre><code>if player.touches(coin):
+    score += 1
+    coin.move_to_random_spot()</code></pre>
+            </article>
+
+            <article id="cyber" class="panel">
+              <h3>Cybersecurity</h3>
+              <p>Solve puzzles and learn to defend systems. <a href="cybersecurity.html">More about cybersecurity</a></p>
+<pre><code>secret = "MRLQ XV"
+for letter in secret:
+    if letter == " ":
+        print(" ", end="")
+    else:
+        print(chr((ord(letter) - 68) % 26 + 65), end="")
+# Can you work out what it prints?</code></pre>
+            </article>
+
+            <article id="pi" class="panel">
+              <h3>Raspberry Pi</h3>
+              <p>Build gadgets that combine code and hardware. <a href="raspberry-pi.html">More about Raspberry Pi</a></p>
+<pre><code>from machine import Pin
+from time import sleep
+
+led = Pin("LED", Pin.OUT)
+
+while True:
+    led.toggle()
+    sleep(0.5)</code></pre>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p class="wrap">Programming Club at <a href="https://dulaneyhs.bcps.org/">Dulaney High School</a></p>
+    </footer>
+  </body>
+</html>

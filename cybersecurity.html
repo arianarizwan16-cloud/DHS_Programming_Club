@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cybersecurity | Dulaney Programming Club</title>
+    <meta name="description" content="Cybersecurity at the Dulaney Programming Club.">
+    <link rel="stylesheet" href="stylesheet.css">
+    <script src="index.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+      <a class="logo" href="index.html"><img src="team-logo.png" alt="Dulaney Programming Club home" width="412" height="480"></a>
+      <nav aria-label="Main">
+        <a class="brand" href="index.html">Dulaney Programming Club</a>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="announcements.html">Announcements</a></li>
+          <li><a href="tracks.html">Tracks</a></li>
+          <li><a href="cybersecurity.html" aria-current="page">Cybersecurity</a></li>
+          <li><a href="raspberry-pi.html">Raspberry Pi</a></li>
+          <li><a href="game-jam.html">Game Jam</a></li>
+          <li><a href="join.html">Join</a></li>
+        </ul>
+      </nav>
+      <a class="logo" href="https://dulaneyhs.bcps.org/"><img src="logo.png" alt="Dulaney High School" width="341" height="480"></a>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro page-title">
+        <div class="wrap">
+          <h1>Cybersecurity</h1>
+          <p class="lead">Solve puzzles and learn to defend systems.</p>
+        </div>
+      </section>
+
+      <section class="wrap">
+        <h2>Compete with us</h2>
+        <p class="lead">Our cybersecurity team is preparing for the <a href="https://www.lbc2.org/">Loyola Blakefield Cyber Challenge (LBC2)</a>.</p>
+        <p>Teams face realistic cyber threats and work out how to handle them. Beginners are welcome.</p>
+        <dl>
+          <div>
+            <dt>Date</dt>
+            <dd>Saturday, March 20, 2027</dd>
+          </div>
+          <div>
+            <dt>Where</dt>
+            <dd>Loyola Blakefield, Towson</dd>
+          </div>
+        </dl>
+        <p>Want to be on the team? Come to a Thursday meeting. <a href="join.html">How to join</a></p>
+      </section>
+
+      <section class="band">
+        <div class="wrap">
+        <h2>Crack the code</h2>
+        <p>This message was hidden by moving every letter forward in the alphabet. Slide until you can read it.</p>
+        <div class="cipher">
+          <p class="secret">MRLQ XV</p>
+          <label for="shift">Move letters back by <output id="shift-amount" for="shift">0</output></label>
+          <input id="shift" type="range" min="0" max="25" value="0">
+          <p class="secret" id="decoded" aria-live="polite">MRLQ XV</p>
+        </div>
+        <p>It's called a Caesar cipher. With only 25 shifts to try, it's easy to break, which is why modern encryption works very differently.</p>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap">
+          <h2>What you can explore</h2>
+          <ul class="topics">
+            <li><strong>Cryptography</strong> Make and break secret codes.</li>
+            <li><strong>Web security</strong> See how websites get attacked, and how to protect them.</li>
+            <li><strong>Forensics</strong> Find clues hidden in files.</li>
+            <li><strong>Staying safe</strong> Spot phishing and protect your accounts.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="band">
+        <div class="wrap">
+        <h2>Practice on your own</h2>
+        <ul class="links">
+          <li><a href="https://picoctf.org/">picoCTF</a>: free security puzzles made for students</li>
+          <li><a href="https://overthewire.org/wargames/">OverTheWire</a>: games that teach Linux and security skills</li>
+        </ul>
+        <p class="note">Only test systems you own or have permission to use.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p class="wrap">Programming Club at <a href="https://dulaneyhs.bcps.org/">Dulaney High School</a></p>
+    </footer>
+  </body>
+</html>
